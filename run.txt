@@ -1,0 +1,6 @@
+clone this repository 
+ensure you are having the react and vs code environment setup 
+with installed nodejs 
+then locate to the the folder path 
+run cmd
+npm start 
